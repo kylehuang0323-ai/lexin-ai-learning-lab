@@ -16,7 +16,13 @@
 
 ---
 
-## 2) Day 1 快速开始（本地模型）
+## 2) 第一次操作（推荐先看）
+
+- 首次完整流程（30~60 分钟）：
+  - [`03-experiments/ollama-ab-test.md`](03-experiments/ollama-ab-test.md)
+- 一键概览：安装 → 拉模型 → 跑 benchmark → 填 CSV → 提交 GitHub
+
+快速命令版：
 
 ```bash
 # 1. 安装并启动 Ollama
@@ -28,6 +34,11 @@ ollama pull phi4-mini
 ollama pull glm4
 ollama pull deepseek-coder-v2
 ollama pull deepseek-r1:14b
+
+# 3. 执行 benchmark
+python3 03-experiments/benchmark_ollama.py \
+  --models phi4-mini glm4 deepseek-coder-v2 deepseek-r1:14b \
+  --runs 3
 ```
 
 ---
