@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lexin AI Learning Lab</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; margin: 0; background:#0b1020; color:#e7ecff; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 20px 60px; }
+    h1 { margin: 0 0 8px; font-size: 32px; }
+    .sub { color:#b6c2ff; margin-bottom: 24px; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+    .card { background:#141c35; border:1px solid #2a3767; border-radius:12px; padding:16px; }
+    .card h3 { margin:0 0 8px; font-size:18px; }
+    a { color:#8cc2ff; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    code { background:#1b2445; padding:2px 6px; border-radius:6px; }
+    .footer { margin-top: 24px; color:#9fb0e8; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Lexin AI Learning Lab</h1>
+    <div class="sub">本地轻量模型学习与实验仓库（Mac mini M4 Pro）</div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>学习路线图</h3>
+        <a href="https://github.com/kylehuang0323-ai/lexin-ai-learning-lab/blob/main/01-notes/2026-12-14-local-llm-learning-roadmap.md">查看笔记</a>
+      </div>
+      <div class="card">
+        <h3>省 Token 提示词</h3>
+        <a href="https://github.com/kylehuang0323-ai/lexin-ai-learning-lab/blob/main/02-prompts/token-saving-mode.md">查看模板</a>
+      </div>
+      <div class="card">
+        <h3>A/B 实验说明</h3>
+        <a href="https://github.com/kylehuang0323-ai/lexin-ai-learning-lab/blob/main/03-experiments/ollama-ab-test.md">查看步骤</a>
+      </div>
+      <div class="card">
+        <h3>Benchmark 脚本</h3>
+        <a href="https://github.com/kylehuang0323-ai/lexin-ai-learning-lab/blob/main/03-experiments/benchmark_ollama.py">打开脚本</a>
+      </div>
+      <div class="card">
+        <h3>评测模板</h3>
+        <a href="https://github.com/kylehuang0323-ai/lexin-ai-learning-lab/blob/main/04-eval/baseline-template.csv">下载 CSV</a>
+      </div>
+      <div class="card">
+        <h3>仓库主页</h3>
+        <a href="https://github.com/kylehuang0323-ai/lexin-ai-learning-lab">GitHub Repository</a>
+      </div>
+    </div>
+
+    <div class="footer">
+      建议默认模型路由：<code>phi4-mini</code> → <code>glm4</code> → <code>deepseek-coder-v2</code> / <code>deepseek-r1:14b</code>
+    </div>
+  </div>
+</body>
+</html>

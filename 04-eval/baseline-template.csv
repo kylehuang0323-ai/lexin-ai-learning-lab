@@ -1,0 +1,5 @@
+date,task,model,latency_sec,quality_score_1_to_5,output_chars,notes
+2026-12-14,token-saving-advice,phi4-mini,,,,
+2026-12-14,token-saving-advice,glm4,,,,
+2026-12-14,token-saving-advice,deepseek-coder-v2,,,,
+2026-12-14,token-saving-advice,deepseek-r1:14b,,,,
