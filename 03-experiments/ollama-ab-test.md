@@ -8,7 +8,7 @@
 
 完成后你将拥有：
 
-1. 本机可运行的 4 个本地模型
+1. 本机可运行的 3 个 Qwen 本地模型
 2. 一次标准化 benchmark 输出
 3. 一份可复用的评测记录（CSV）
 4. 一次完整 Git 提交（可在其他机器查看）
@@ -62,10 +62,9 @@ curl http://localhost:11434/api/tags
 ## 3) 拉取模型（10~30 分钟，取决于网络）
 
 ```bash
-ollama pull phi4-mini
-ollama pull glm4
-ollama pull deepseek-coder-v2
-ollama pull deepseek-r1:14b
+ollama pull qwen2.5:7b
+ollama pull qwen2.5:14b
+ollama pull qwen2.5-coder:14b
 ```
 
 查看是否已下载：
@@ -79,7 +78,7 @@ ollama list
 ## 4) 跑一次交互测试（3 分钟）
 
 ```bash
-ollama run glm4
+ollama run qwen2.5:14b
 ```
 
 输入：
@@ -99,7 +98,7 @@ ollama run glm4
 
 ```bash
 python3 03-experiments/benchmark_ollama.py \
-  --models phi4-mini glm4 deepseek-coder-v2 deepseek-r1:14b \
+  --models qwen2.5:7b qwen2.5:14b qwen2.5-coder:14b \
   --runs 3
 ```
 
@@ -152,7 +151,7 @@ brew services start ollama
 再重试。
 
 ### Q3: 模型拉取很慢
-优先切网络/VPN；先拉 `phi4-mini` + `glm4` 也能先开始测试。
+优先切网络/VPN；先拉 `qwen2.5:7b` + `qwen2.5:14b` 也能先开始测试。
 
 ### Q4: `python3` 不存在
 安装 Xcode Command Line Tools：
@@ -166,4 +165,5 @@ xcode-select --install
 
 - 将 `--runs 3` 升到 `--runs 5`
 - 替换 prompt 为你的真实工作任务
-- 固定默认路由：`phi4-mini -> glm4 -> deepseek-coder-v2/deepseek-r1:14b`
+- 固定默认路由：`qwen2.5:7b -> qwen2.5:14b -> qwen2.5-coder:14b`
+- 进入实时 Agent 训练：`05-agent/README.md`
