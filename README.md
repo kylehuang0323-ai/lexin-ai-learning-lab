@@ -22,33 +22,34 @@
   - [`03-experiments/ollama-ab-test.md`](03-experiments/ollama-ab-test.md)
 - 一键概览：安装 → 拉模型 → 跑 benchmark → 填 CSV → 提交 GitHub
 
-快速命令版：
+快速命令版（Qwen 路由）：
 
 ```bash
 # 1. 安装并启动 Ollama
 brew install ollama
 brew services start ollama
 
-# 2. 拉取推荐模型（非 Qwen2.5）
-ollama pull phi4-mini
-ollama pull glm4
-ollama pull deepseek-coder-v2
-ollama pull deepseek-r1:14b
+# 2. 拉取推荐模型（Qwen）
+ollama pull qwen2.5:7b
+ollama pull qwen2.5:14b
+ollama pull qwen2.5-coder:14b
 
-# 3. 执行 benchmark
+# 3. 执行 benchmark（可先沿用现有脚本）
 python3 03-experiments/benchmark_ollama.py \
-  --models phi4-mini glm4 deepseek-coder-v2 deepseek-r1:14b \
+  --models qwen2.5:7b qwen2.5:14b qwen2.5-coder:14b \
   --runs 3
 ```
-
 ---
 
-## 3) 推荐模型池（非 Qwen2.5）
+## 3) 推荐模型池（Qwen）
 
-- 低延迟任务：`phi4-mini`
-- 中文通用：`glm4`
-- 代码任务：`deepseek-coder-v2`
-- 复杂问题兜底：`deepseek-r1:14b`
+- 低延迟任务：`qwen2.5:7b`
+- 通用主力：`qwen2.5:14b`
+- 操作/代码任务：`qwen2.5-coder:14b`
+- 复杂问题兜底（可选）：`qwen2.5:32b`
+
+路由说明：[`02-prompts/qwen-routing.md`](02-prompts/qwen-routing.md)
+评测清单：[`03-experiments/qwen-eval-checklist.md`](03-experiments/qwen-eval-checklist.md)
 
 ---
 
