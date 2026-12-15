@@ -15,6 +15,39 @@
 
 ---
 
+## 0.5) 新机器先准备仓库（关键）
+
+> 如果你在新 Mac 上执行 `cd ~/lexin-ai-learning-lab` 报 `no such file or directory`，通常是仓库还没 clone 或路径不在家目录。
+
+先执行：
+
+```bash
+cd ~
+ls | grep lexin-ai-learning-lab
+```
+
+- 如果没有输出（未 clone）：
+
+```bash
+git clone https://github.com/kylehuang0323-ai/lexin-ai-learning-lab.git
+cd lexin-ai-learning-lab
+```
+
+- 如果有输出但无法进入，查真实路径：
+
+```bash
+find ~ -type d -name "lexin-ai-learning-lab" 2>/dev/null | head -n 5
+```
+
+最后确认你在仓库根目录：
+
+```bash
+pwd
+ls
+```
+
+---
+
 ## 1) 前置检查（2 分钟）
 
 在 macOS 终端执行：
@@ -139,6 +172,18 @@ git push origin main
 ---
 
 ## 8) 常见问题（快速定位）
+
+### Q0: `cd ~/lexin-ai-learning-lab` 提示 `no such file or directory`
+先回家目录检查：
+```bash
+cd ~
+ls | grep lexin-ai-learning-lab
+```
+没有结果就先 clone：
+```bash
+git clone https://github.com/kylehuang0323-ai/lexin-ai-learning-lab.git
+cd lexin-ai-learning-lab
+```
 
 ### Q1: `command not found: brew`
 先完成第 1 节的 Homebrew 安装与 `shellenv` 配置。

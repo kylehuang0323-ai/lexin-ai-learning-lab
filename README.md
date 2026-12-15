@@ -26,6 +26,11 @@
 快速命令版（Qwen 路由）：
 
 ```bash
+# 0. 新机器先拉仓库（如果你还没 clone）
+cd ~
+git clone https://github.com/kylehuang0323-ai/lexin-ai-learning-lab.git
+cd lexin-ai-learning-lab
+
 # 1. 安装并启动 Ollama
 brew install ollama
 brew services start ollama
