@@ -61,6 +61,8 @@ python3 03-experiments/benchmark_ollama.py \
 
 ## 4) 训练路径（按“本地实时 Agent”思路）
 
+执行型 Agent 的可跟做流程（推荐直接照着跑）：[`05-agent/README.md`](05-agent/README.md)
+
 ### Phase A：模型基线（1~2 天）
 - 跑通 `qwen2.5:7b / 14b / coder:14b`
 - 用同一批任务做 A/B
